@@ -10,9 +10,8 @@ Used to return information about the /stick command and settings
 
 ## Forms
 <!--tlo-forms-start-->
-### {{ renderMember(type='stick', name='Stick') }}
-
-:   
+/// member | stick Stick
+///
 
 <!--tlo-forms-end-->
 

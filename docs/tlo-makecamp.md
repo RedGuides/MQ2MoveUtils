@@ -10,9 +10,8 @@ Used to return information about the camp created with the /MakeCamp command
 
 ## Forms
 <!--tlo-forms-start-->
-### {{ renderMember(type='makecamp', name='MakeCamp') }}
-
-:   
+/// member | makecamp MakeCamp
+///
 
 <!--tlo-forms-end-->
 

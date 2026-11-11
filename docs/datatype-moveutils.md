@@ -10,77 +10,77 @@ Members of this datatype relate to plugin settings and generic information and c
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='bool', name='Aggro') }}
+/// member | bool Aggro
+Displays true if you are facing your target and your target is facing you.
+///
 
-:   Displays true if you are facing your target and your target is facing you.
+/// member | string Command
+Displays the currently active command. MAKECAMP returns if a camp is setup but no other command is currently in use.
+///
 
-### {{ renderMember(type='string', name='Command') }}
+/// member | float DistStuck
+Displays the amount of distance needed to have moved (compared against pulse average) or else considered stuck by stucklogic.
+///
 
-:   Displays the currently active command. MAKECAMP returns if a camp is setup but no other command is currently in use.
+/// member | bool FullVerbosity
+Displays true if fullverbosity is enabled.
+///
 
-### {{ renderMember(type='float', name='DistStuck') }}
+/// member | bool GM
+Displays true if BreakonGM fired.
+///
 
-:   Displays the amount of distance needed to have moved (compared against pulse average) or else considered stuck by stucklogic.
+/// member | bool MovePause
+Displays true if mpause (PauseKB) is enabled.
+///
 
-### {{ renderMember(type='bool', name='FullVerbosity') }}
+/// member | int PauseMaxDelay
+Displays the max delay for mousepause and mpause to resume command in ms.
+///
 
-:   Displays true if fullverbosity is enabled.
+/// member | int PauseMinDelay
+Displays the min delay for mousepause and mpause to resume command in ms.
+///
 
-### {{ renderMember(type='bool', name='GM') }}
+/// member | int PulseCheck
+Displays the number of pulses used to average movement rate for stucklogic.
+///
 
-:   Displays true if BreakonGM fired.
+/// member | int PulseUnstuck
+Displays the number of pulses successfully moved forward after being stuck to be considered unstuck.
+///
 
-### {{ renderMember(type='bool', name='MovePause') }}
+/// member | bool Stuck
+Displays true if plugin stucklogic has determined you are currently stuck.
+///
 
-:   Displays true if mpause (PauseKB) is enabled.
+/// member | bool StuckLogic
+Displays true if stucklogic is enabled.
+///
 
-### {{ renderMember(type='int', name='PauseMaxDelay') }}
+/// member | bool Summoned
+Displays true if BreakonSummon is enabled and has fired due to your character being summoned beyond breakonsummon distance.
+///
 
-:   Displays the max delay for mousepause and mpause to resume command in ms.
+/// member | bool TotalSilence
+Displays true if totalsilence is enabled.
+///
 
-### {{ renderMember(type='int', name='PauseMinDelay') }}
+/// member | bool TryToJump
+Displays true if stucklogic trytojump is enabled.
+///
 
-:   Displays the min delay for mousepause and mpause to resume command in ms.
+/// member | bool Verbosity
+Displays true if verbosity is enabled.
+///
 
-### {{ renderMember(type='int', name='PulseCheck') }}
+/// member | float Version
+Displays the version number of the plugin.
+///
 
-:   Displays the number of pulses used to average movement rate for stucklogic.
-
-### {{ renderMember(type='int', name='PulseUnstuck') }}
-
-:   Displays the number of pulses successfully moved forward after being stuck to be considered unstuck.
-
-### {{ renderMember(type='bool', name='Stuck') }}
-
-:   Displays true if plugin stucklogic has determined you are currently stuck.
-
-### {{ renderMember(type='bool', name='StuckLogic') }}
-
-:   Displays true if stucklogic is enabled.
-
-### {{ renderMember(type='bool', name='Summoned') }}
-
-:   Displays true if BreakonSummon is enabled and has fired due to your character being summoned beyond breakonsummon distance.
-
-### {{ renderMember(type='bool', name='TotalSilence') }}
-
-:   Displays true if totalsilence is enabled.
-
-### {{ renderMember(type='bool', name='TryToJump') }}
-
-:   Displays true if stucklogic trytojump is enabled.
-
-### {{ renderMember(type='bool', name='Verbosity') }}
-
-:   Displays true if verbosity is enabled.
-
-### {{ renderMember(type='float', name='Version') }}
-
-:   Displays the version number of the plugin.
-
-### {{ renderMember(type='string', name='To string') }}
-
-:   Same as Command
+/// member | string To string
+Same as Command
+///
 
 <!--dt-members-end-->
 

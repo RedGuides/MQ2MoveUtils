@@ -10,93 +10,93 @@ Members of this datatype relate to the '/makecamp' command and can be accessed v
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='string', name='Status') }}
+/// member | string Status
+Displays status of MakeCamp command. AltCamp returns off.
+///
 
-:   Displays status of MakeCamp command. AltCamp returns off.
+/// member | bool Leash
+Displays true if leash is enabled.
+///
 
-### {{ renderMember(type='bool', name='Leash') }}
+/// member | float AltAnchorX
+Location of current altcamp X anchor.
+///
 
-:   Displays true if leash is enabled.
+/// member | float AltAnchorY
+Location of current altcamp Y anchor.
+///
 
-### {{ renderMember(type='float', name='AltAnchorX') }}
+/// member | float AltCampDist
+Distance to altcamp anchor from your current location. Returns 0.00 if altcamp not established.
+///
 
-:   Location of current altcamp X anchor.
+/// member | float AltRadius
+Size of altcamp radius.
+///
 
-### {{ renderMember(type='float', name='AltAnchorY') }}
+/// member | float AnchorX
+Location of current camp X anchor.
+///
 
-:   Location of current altcamp Y anchor.
+/// member | float AnchorY
+Location of current camp Y anchor.
+///
 
-### {{ renderMember(type='float', name='AltCampDist') }}
+/// member | float Bearing
+Bearing (heading) of camp scattering.
+///
 
-:   Distance to altcamp anchor from your current location. Returns 0.00 if altcamp not established.
+/// member | float CampDist
+Distance to camp anchor from your current location. Returns 0.00 if camp is disabled.
+///
 
-### {{ renderMember(type='float', name='AltRadius') }}
+/// member | float CampRadius
+Size of camp radius.
+///
 
-:   Size of altcamp radius.
+/// member | float LeashLength
+Size of Leash Length. (Greater than or equal to CampRadius)
+///
 
-### {{ renderMember(type='float', name='AnchorX') }}
+/// member | int MaxDelay
+Displays the max delay for auto-returning to camp in ms. (125 or more greater than MinDelay)
+///
 
-:   Location of current camp X anchor.
+/// member | int MinDelay
+Displays the min delay for auto-returning to camp in ms. (125 or greater)
+///
 
-### {{ renderMember(type='float', name='AnchorY') }}
+/// member | bool ReturnHaveTarget
+Displays true if ReturnHaveTarget is enabled.
+///
 
-:   Location of current camp Y anchor.
+/// member | bool Returning
+Displays true if /makecamp return issued.
+///
 
-### {{ renderMember(type='float', name='Bearing') }}
+/// member | bool ReturnNoAggro
+Displays true if ReturnNoAggro is enabled.
+///
 
-:   Bearing (heading) of camp scattering.
+/// member | bool ReturnNotLooting
+Displays true if ReturnNotLooting is enabled.
+///
 
-### {{ renderMember(type='float', name='CampDist') }}
+/// member | float ScatDist
+Distance from anchor to perform scatter.
+///
 
-:   Distance to camp anchor from your current location. Returns 0.00 if camp is disabled.
+/// member | float ScatSize
+Size of scattering radius.
+///
 
-### {{ renderMember(type='float', name='CampRadius') }}
+/// member | bool Scatter
+Displays true if camp scattering enabled.
+///
 
-:   Size of camp radius.
-
-### {{ renderMember(type='float', name='LeashLength') }}
-
-:   Size of Leash Length. (Greater than or equal to CampRadius)
-
-### {{ renderMember(type='int', name='MaxDelay') }}
-
-:   Displays the max delay for auto-returning to camp in ms. (125 or more greater than MinDelay)
-
-### {{ renderMember(type='int', name='MinDelay') }}
-
-:   Displays the min delay for auto-returning to camp in ms. (125 or greater)
-
-### {{ renderMember(type='bool', name='ReturnHaveTarget') }}
-
-:   Displays true if ReturnHaveTarget is enabled.
-
-### {{ renderMember(type='bool', name='Returning') }}
-
-:   Displays true if /makecamp return issued.
-
-### {{ renderMember(type='bool', name='ReturnNoAggro') }}
-
-:   Displays true if ReturnNoAggro is enabled.
-
-### {{ renderMember(type='bool', name='ReturnNotLooting') }}
-
-:   Displays true if ReturnNotLooting is enabled.
-
-### {{ renderMember(type='float', name='ScatDist') }}
-
-:   Distance from anchor to perform scatter.
-
-### {{ renderMember(type='float', name='ScatSize') }}
-
-:   Size of scattering radius.
-
-### {{ renderMember(type='bool', name='Scatter') }}
-
-:   Displays true if camp scattering enabled.
-
-### {{ renderMember(type='string', name='To string') }}
-
-:   Same as Status.
+/// member | string To string
+Same as Status.
+///
 
 <!--dt-members-end-->
 

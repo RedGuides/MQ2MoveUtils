@@ -10,9 +10,8 @@ Used to return information about the circle created with the /circle command
 
 ## Forms
 <!--tlo-forms-start-->
-### {{ renderMember(type='circle', name='Circle') }}
-
-:   
+/// member | circle Circle
+///
 
 <!--tlo-forms-end-->
 

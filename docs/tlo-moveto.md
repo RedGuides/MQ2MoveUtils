@@ -10,9 +10,8 @@ Used to return information about the /moveto command.
 
 ## Forms
 <!--tlo-forms-start-->
-### {{ renderMember(type='moveto', name='MoveTo') }}
-
-:   
+/// member | moveto MoveTo
+///
 
 <!--tlo-forms-end-->
 

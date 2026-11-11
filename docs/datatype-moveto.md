@@ -10,41 +10,41 @@ Members of this datatype relate to the '/moveto' command and can be accessed via
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='float', name='ArrivalDist') }}
+/// member | float ArrivalDist
+Acceptable arrival distance.
+///
 
-:   Acceptable arrival distance.
+/// member | float ArrivalDistX
+Acceptable arrival distance for precisex.
+///
 
-### {{ renderMember(type='float', name='ArrivalDistX') }}
+/// member | float ArrivalDistY
+Acceptable arrival distance for precisey.
+///
 
-:   Acceptable arrival distance for precisex.
+/// member | bool Broken
+Returns true if BreakonAggro or BreakonHit event have halted moveto prematurely.
+///
 
-### {{ renderMember(type='float', name='ArrivalDistY') }}
+/// member | bool CampStopped
+Displays true if within moveto distance of makecamp Y X location.
+///
 
-:   Acceptable arrival distance for precisey.
+/// member | bool Moving
+Displays true if moveto or camp return is active.
+///
 
-### {{ renderMember(type='bool', name='Broken') }}
+/// member | bool Stopped
+Displays true if the last moveto command completed successfully.
+///
 
-:   Returns true if BreakonAggro or BreakonHit event have halted moveto prematurely.
+/// member | bool UseWalk
+Returns true if UseWalk is enabled.
+///
 
-### {{ renderMember(type='bool', name='CampStopped') }}
-
-:   Displays true if within moveto distance of makecamp Y X location.
-
-### {{ renderMember(type='bool', name='Moving') }}
-
-:   Displays true if moveto or camp return is active.
-
-### {{ renderMember(type='bool', name='Stopped') }}
-
-:   Displays true if the last moveto command completed successfully.
-
-### {{ renderMember(type='bool', name='UseWalk') }}
-
-:   Returns true if UseWalk is enabled.
-
-### {{ renderMember(type='bool', name='To string') }}
-
-:   Displays on if a moveto command is active.
+/// member | bool To string
+Displays on if a moveto command is active.
+///
 
 <!--dt-members-end-->
 

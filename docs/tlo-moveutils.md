@@ -10,9 +10,8 @@ Used to return information about plugin settings and general plugin information
 
 ## Forms
 <!--tlo-forms-start-->
-### {{ renderMember(type='MoveUtils', name='MoveUtils') }}
-
-:   
+/// member | MoveUtils MoveUtils
+///
 
 <!--tlo-forms-end-->
 

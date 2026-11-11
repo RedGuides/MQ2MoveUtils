@@ -10,45 +10,45 @@ Members of this datatype relate to the '/circle' command and can be accessed via
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='string', name='Status') }}
+/// member | string Status
+Returns off / paused / on. On if circling.
+///
 
-:   Returns off / paused / on. On if circling.
+/// member | float CircleY
+Location of circle center Y.
+///
 
-### {{ renderMember(type='float', name='CircleY') }}
+/// member | float CircleX
+Location of circle center X.
+///
 
-:   Location of circle center Y.
+/// member | bool Drunken
+Displays true if drunken.
+///
 
-### {{ renderMember(type='float', name='CircleX') }}
+/// member | string Rotation
+Displays CCW if reverse circling.
+///
 
-:   Location of circle center X.
+/// member | string Direction
+Movement direction of current circle.
+///
 
-### {{ renderMember(type='bool', name='Drunken') }}
+/// member | bool Clockwise
+Displays false if reverse circling.
+///
 
-:   Displays true if drunken.
+/// member | bool Backwards
+Displays true if movement direction backwards.
+///
 
-### {{ renderMember(type='string', name='Rotation') }}
+/// member | float Radius
+Radius size of circle.
+///
 
-:   Displays CCW if reverse circling.
-
-### {{ renderMember(type='string', name='Direction') }}
-
-:   Movement direction of current circle.
-
-### {{ renderMember(type='bool', name='Clockwise') }}
-
-:   Displays false if reverse circling.
-
-### {{ renderMember(type='bool', name='Backwards') }}
-
-:   Displays true if movement direction backwards.
-
-### {{ renderMember(type='float', name='Radius') }}
-
-:   Radius size of circle.
-
-### {{ renderMember(type='string', name='To string') }}
-
-:   Same as Status
+/// member | string To string
+Same as Status
+///
 
 <!--dt-members-end-->
 
